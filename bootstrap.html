@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body >
+    <h1>Мой сайт с применением bootstrap</h1>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Домой</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Связь</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Услуги
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Поиск" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Поиск</button>
+      </form>
+    </div>
+  </div>
+</nav>
+        
+    <div class="text-center text-primary">
+        <p>Эргономика — это научная дисциплина и практика, изучающая взаимодействие человека с элементами системы (инструментами, оборудованием, окружающей средой) для оптимизации комфорта, безопасности и производительности труда. Она занимается адаптацией рабочего места, предметов и задач к физическим и психологическим особенностям человека, чтобы минимизировать дискомфорт и риск травм, повышая при этом эффективность. </p>
+    </div>
+    <h3>Области применения:</h3>
+    <div class="grid gap-5">
+    <div class="bg-primary-subtle p-2">Промышленность: <br> При проектировании машин, станков, инструментов и рабочих мест.</div>
+    <div class="bg-warning-subtle p-2">Дизайн: <br> При создании комфортных и функциональных интерьеров, мебели и других предметов, таких как кресла, которые должны обеспечивать правильную осанку.</div>
+    <div class="bg-warning p-2">Программное обеспечение: <br> При разработке интерфейсов, которые должны быть интуитивно понятными и удобными для пользователя.</div>
+    <div class="bg-success p-2">Транспорт: <br>При проектировании автомобилей и других транспортных средств для повышения безопасности и комфорта водителя.</div>
+    </div>
+
+    <div id="carouselExampleFade" class="carousel slide carousel-fade">
+  <div class="carousel-inner">
+    <div class="carousel-item active p-2">
+      <img src="./2-obkladinka-min.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./3.jpg" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="./1 ehrgonomika-i-zdorove.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<footer class="d-flex justify-content-center bg-warning-subtle">
+    ЗАВЕРШЕНИЕ BOOTSTRAP
+  </footer>
+</body>
+</html>
